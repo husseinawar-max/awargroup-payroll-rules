@@ -1,0 +1,59 @@
+{
+  "format": "awargroup-payroll-rules",
+  "version": "2026-11-26",
+  "published": "2026-11-26",
+  "country": "Lebanon",
+  "notes": "Lebanese private-sector payroll rules in force on 26 November 2026.",
+  "changes": [
+    "Family allowances raised by Decree 2923 (April 2026): spouse LBP 2,100,000, per child LBP 1,155,000 (max 5); family branch ceiling LBP 28,000,000."
+  ],
+  "sources": "Minimum wage LBP 28,000,000 (Aug 2025). Transport LBP 450,000 / working day (Decree 12966, Feb 2024). Family allowances: spouse 2,100,000 + 1,155,000 per child, max 5 (Decree 2923, Apr 2026). NSSF sickness 8% + 3% (ceiling 120M), family 6% (ceiling 28M), end of service 8.5%. Tax brackets and family deductions: Budget Law 2024 - check the 2026 Ministry of Finance circular.",
+  "settings": {
+    "min_wage": 28000000,
+    "transport_day": 450000,
+    "spouse_allow": 2100000,
+    "child_allow": 1155000,
+    "max_children": 5,
+    "sick_er": 8.0,
+    "sick_ee": 3.0,
+    "sick_ceiling": 120000000,
+    "fam_er": 6.0,
+    "fam_ceiling": 28000000,
+    "eos_er": 8.5,
+    "tax_brackets": [
+      [
+        360000000,
+        2
+      ],
+      [
+        900000000,
+        4
+      ],
+      [
+        1800000000,
+        7
+      ],
+      [
+        3600000000,
+        11
+      ],
+      [
+        7200000000,
+        15
+      ],
+      [
+        13500000000,
+        20
+      ],
+      [
+        null,
+        25
+      ]
+    ],
+    "ded_single": 450000000,
+    "ded_spouse": 225000000,
+    "ded_child": 45000000,
+    "ded_max_children": 5,
+    "ee_nssf_deductible": "no"
+  }
+}
